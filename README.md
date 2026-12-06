@@ -1,52 +1,51 @@
 # Hotel Management System
 
-A browser-based hotel operations demo built with plain HTML, CSS and JavaScript. It provides simple screens for managing rooms, bookings, guest check-ins and billing records.
-
-## Features in the current frontend
-
-- Dashboard with room and booking summaries
-- Add, view and edit room records
-- Create and view bookings
-- Guest check-in workflow
-- Add and view billing charges
-- Section-based navigation
-
-## Tech stack
-
-- HTML
-- CSS
-- Vanilla JavaScript
-- Browser `localStorage` for persistence
+A browser-based hotel operations demo built with HTML, CSS and vanilla JavaScript. It includes a dashboard, room management, bookings, guest check-in/check-out and invoice previews.
 
 ## Run locally
 
-No package manager or backend server is required.
+Open `index.html` directly in a modern browser, or run a local static server:
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Asjadpathan31/hotel-management-project.git
-   cd hotel-management-project
-   ```
-2. Open `index.html` in a modern browser.
-
-For a local static server, you can also run:
 ```bash
 python -m http.server 8000
 ```
-Then open http://localhost:8000.
 
-## Data and project limitations
+Then visit `http://localhost:8000`.
 
-- Records are stored in the current browser's `localStorage`; they are not shared between devices or users.
-- There is no backend API or database in the current repository.
-- This is a learning/demo project, not a production hotel-management system. Do not enter real guest payment details or sensitive personal information.
-- Clearing browser storage will remove locally saved demo records.
+## Features
 
-## Repository files
+- Dashboard with room, booking, occupancy and revenue summaries
+- Add, edit and delete rooms (occupied rooms cannot be deleted)
+- Create and cancel bookings with date and room-capacity validation
+- Guest check-in and check-out workflow
+- Additional booking charges and invoice preview
+- Print invoice or use the browser's Save as PDF option
+- Sample data can be loaded without overwriting existing rooms or booking history
+- Data persists in the current browser through localStorage
 
-- `index.html` — page structure and application sections
-- `styles.css` — visual styling
-- `script.js` — room, booking, check-in, billing and local-storage logic
+## Free GitHub Pages deployment
+
+A GitHub Actions workflow is included at `.github/workflows/deploy.yml`. To publish:
+1. Open the repository's **Settings → Pages**.
+2. Set the build and deployment source to **GitHub Actions**.
+3. Push to `main` or run the workflow manually from the Actions tab.
+4. The expected URL is `https://asjadpathan31.github.io/hotel-management-project/`.
+
+The workflow checks JavaScript syntax and deploys the static files. A successful workflow is required before calling the site live.
+
+## Important limitations
+
+- This is a learning/demo application, not a production hotel system.
+- Data is stored only in the current browser profile; it is not shared between users or devices.
+- Clearing browser storage removes local demo records.
+- Do not enter real guest personal data, payment card details or other sensitive information.
+- The invoice's PDF action uses the browser print dialog; choose **Save as PDF** there.
+
+## Files
+
+- `index.html` — app structure
+- `styles.css` — responsive styling
+- `script.js` — room, booking, check-in, billing and localStorage logic
 
 ## Author
 
