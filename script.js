@@ -159,7 +159,7 @@ function createBooking() {
         roomId: roomSelect.value,
         checkInDate: document.getElementById('checkInDate').value,
         checkOutDate: document.getElementById('checkOutDate').value,
-        numGuests: parseInt(document.getElementById('numGuests').value),
+        numGuests: guestCount,
         specialRequests: document.getElementById('specialRequests').value,
         status: 'confirmed',
         nights: nights,
